@@ -51,7 +51,7 @@ An AI-powered intelligence platform concept designed to extract information and 
 🤝 Connect With Me
 
 - GitHub: "shivansh1918" (https://github.com/shivansh1918)
-- LinkedIn: Add your LinkedIn URL here.
+- LinkedIn: https://www.linkedin.com/in/shivansh-vashishth-530715307
 
 ---
 
